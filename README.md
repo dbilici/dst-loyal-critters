@@ -15,8 +15,10 @@ Public Don't Starve Together mod that modernizes critter benefits so they apply 
 - Original Workshop item: https://steamcommunity.com/sharedfiles/filedetails/?id=849986686
 - Source repository: https://github.com/dbilici/dst-loyal-critters
 - Repository folder: `dst-loyal-critters`
-- Published Workshop version: `1.8.0` (confirmed by maintainer)
-- GitHub release: [`v1.8.0`](https://github.com/dbilici/dst-loyal-critters/releases/tag/v1.8.0)
+- Source version: `1.8.1`
+- Last cleanly downloaded Workshop package: `1.7.4` (verified 2026-12-07)
+- Workshop publication status: `1.8.1` is prepared but not yet published
+- Latest tagged GitHub release: [`v1.8.0`](https://github.com/dbilici/dst-loyal-critters/releases/tag/v1.8.0)
 - Manual validation: Bulbin, Eets, Lamb, debug commands and Pearl adoption/save-load reported successful; final two-player isolation and reconnect tests pending.
 
 ## Features
@@ -81,5 +83,7 @@ Common macOS location:
 - Keep generated or OS-local files out of Git (`.DS_Store`, logs, temporary zips).
 - Keep Workshop metadata in this README.
 - Keep the Steam Workshop page text in `STEAM_WORKSHOP.md`.
-- Tag GitHub releases when publishing Workshop updates.
+- Follow `RELEASING.md` for clean packages, GitHub releases and Workshop updates.
+- GitHub releases are automated from version tags; Steam publication remains a
+  deliberate manual step for Workshop item `3747661184`.
 
