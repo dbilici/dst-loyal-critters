@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.8.1 - Clean release packaging
+
+- Build release archives from an explicit runtime-file allowlist.
+- Exclude generated `mod.manifest` and other manifest files from release archives.
+- Verify archive contents, version metadata, integrity and checksums in CI.
+- Add a tag-driven GitHub Release workflow without automatic Steam publication.
+- Document publishing and clean-install verification for the existing Workshop item.
+
 ## 1.8.0 - Vanilla compatibility and new critters
 
 - Extend vanilla critters without replacing their prefab or skin handling.
