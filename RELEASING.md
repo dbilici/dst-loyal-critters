@@ -45,7 +45,29 @@ Do not create a new Workshop item. In the uploader configuration, keep:
 - Title, description, visibility, and credits: preserve the existing values;
   use `STEAM_WORKSHOP.md` for the updated version line and change notes
 
-If using SteamCMD, place the uploader VDF outside the content folder and run:
+The preferred DST path is Steam Library > Tools > Don't Starve Mod Tools > Mod
+Upload Machine. Select the Don't Starve Together target, choose the existing
+item `3747661184` (Modify, not Create), point it at the extracted content folder,
+copy the version/description/change notes from `STEAM_WORKSHOP.md`, and update it.
+
+As an alternative, SteamCMD accepts Valve's Workshop build VDF format. Keep the
+VDF outside the content folder and make `publishedfileid` exactly `3747661184`:
+
+```text
+"workshopitem"
+{
+    "appid"            "322330"
+    "publishedfileid"  "3747661184"
+    "contentfolder"    "/absolute/path/to/loyal-critters-1.8.1"
+    "previewfile"      "/absolute/path/to/repository/preview.jpg"
+    "visibility"       "0"
+    "title"            "Loyal Critters"
+    "description"      "Paste the Description section from STEAM_WORKSHOP.md"
+    "changenote"       "1.8.1: clean package rebuild; no gameplay changes"
+}
+```
+
+Then run:
 
 ```bash
 steamcmd +login YOUR_STEAM_ACCOUNT \
