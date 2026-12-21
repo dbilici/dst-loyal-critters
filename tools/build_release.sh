@@ -55,11 +55,16 @@ fi
   zip -X -q -r "$archive" "$package_name"
 )
 
-if command -v sha256sum >/dev/null; then
-  (cd "$output_dir" && sha256sum "$(basename "$archive")" > "$(basename "$archive").sha256")
-else
-  (cd "$output_dir" && shasum -a 256 "$(basename "$archive")" > "$(basename "$archive").sha256")
-fi
+(
+  cd "$output_dir"
+  if command -v sha256sum >/dev/null; then
+    checksum=(sha256sum)
+  else
+    checksum=(shasum -a 256)
+  fi
+  "${checksum[@]}" "$package_name.zip" > "$package_name.zip.sha256"
+  "${checksum[@]}" -c "$package_name.zip.sha256"
+)
 
 "$repo_root/tools/verify_release.sh" "$archive" "$version"
 printf 'Built %s\n' "$archive"

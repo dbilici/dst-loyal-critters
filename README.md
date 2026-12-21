@@ -16,9 +16,8 @@ Public Don't Starve Together mod that modernizes critter benefits so they apply 
 - Source repository: https://github.com/dbilici/dst-loyal-critters
 - Repository folder: `dst-loyal-critters`
 - Source version: `1.8.1`
-- Last cleanly downloaded Workshop package: `1.7.4` (verified 2026-12-07)
-- Workshop publication status: `1.8.1` is prepared but not yet published
-- Latest tagged GitHub release: [`v1.8.0`](https://github.com/dbilici/dst-loyal-critters/releases/tag/v1.8.0)
+- Installed Workshop version: `1.8.1` (2026-12-21). The subscribed files matched the clean package after excluding the locally generated `mod.manifest`.
+- [Latest GitHub release and SHA-256 checksum](https://github.com/dbilici/dst-loyal-critters/releases/latest)
 - Manual validation: Bulbin, Eets, Lamb, debug commands and Pearl adoption/save-load reported successful; final two-player isolation and reconnect tests pending.
 
 ## Features
