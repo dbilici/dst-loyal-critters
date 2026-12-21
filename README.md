@@ -2,6 +2,8 @@
 
 Public Don't Starve Together mod that modernizes critter benefits so they apply only to each pet's owner while the pet is fed.
 
+![Loyal Critters](workshop_preview.png)
+
 ## Status
 
 - Steam Workshop visibility: Public
