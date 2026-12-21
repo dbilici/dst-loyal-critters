@@ -41,7 +41,7 @@ Do not create a new Workshop item. In the uploader configuration, keep:
 - Published file ID: `3747661184`
 - Content folder: the extracted `loyal-critters-1.8.1` directory (the directory
   that directly contains `modinfo.lua`)
-- Preview: the repository's `preview.jpg`
+- Preview: the repository's `workshop_preview.png`
 - Title, description, visibility, and credits: preserve the existing values;
   use `STEAM_WORKSHOP.md` for the updated version line and change notes
 
@@ -59,7 +59,7 @@ VDF outside the content folder and make `publishedfileid` exactly `3747661184`:
     "appid"            "322330"
     "publishedfileid"  "3747661184"
     "contentfolder"    "/absolute/path/to/loyal-critters-1.8.1"
-    "previewfile"      "/absolute/path/to/repository/preview.jpg"
+    "previewfile"      "/absolute/path/to/repository/workshop_preview.png"
     "visibility"       "0"
     "title"            "Loyal Critters"
     "description"      "Paste the Description section from STEAM_WORKSHOP.md"
