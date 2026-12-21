@@ -30,28 +30,8 @@ jobs:
           sudo apt-get update
           sudo apt-get install --yes lua5.1
 
-      - name: Check Lua syntax
-        run: |
-          find . -name '*.lua' -not -path './.git/*' -print0 \
-            | xargs -0 -n1 luac5.1 -p
-
-      - name: Run Walter critter regression test
-        run: lua5.1 tests/walter_critter_spec.lua
-
-      - name: Run critter compatibility regression tests
-        run: lua5.1 tests/critter_compatibility_spec.lua
-
-      - name: Run Peeper camera regression tests
-        run: lua5.1 tests/camera_spec.lua
-
-      - name: Run lighting regression tests
-        run: lua5.1 tests/lighting_spec.lua
-
-      - name: Guard against obsolete prefab overrides
-        run: lua5.1 tests/critter_skin_spec.lua
-
-      - name: Run new critter ability tests
-        run: lua5.1 tests/new_critter_spec.lua
+      - name: Run Lua 5.1 checks
+        run: tools/run_tests.sh
 
       - name: Check release metadata
         shell: bash
@@ -69,3 +49,16 @@ jobs:
           if [[ -f STEAM_WORKSHOP.md ]]; then
             grep -F "$version" STEAM_WORKSHOP.md
           fi
+
+      - name: Build and verify clean release package
+        run: tools/build_release.sh "" dist
+
+      - name: Upload release package for inspection
+        uses: actions/upload-artifact@v4
+        with:
+          name: loyal-critters-${{ github.sha }}
+          path: |
+            dist/*.zip
+            dist/*.sha256
+          if-no-files-found: error
+          retention-days: 14
